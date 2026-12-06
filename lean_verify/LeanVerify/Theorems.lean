@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms gorgon_static_analyzer_reentrancy_blocked
+#print axioms gorgon_static_analyzer_underpaid_rejected
+#print axioms gorgon_static_analyzer_zero_owner_rejected
+#print axioms gorgon_static_analyzer_mint_preserves_cap
+#print axioms gorgon_static_analyzer_mint_conserves_supply_diff
+end LeanVerify
